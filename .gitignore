@@ -18,3 +18,13 @@ credentials*
 
 # Private notes stay out of this public repo
 private/
+
+# Code project build output and dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.log
