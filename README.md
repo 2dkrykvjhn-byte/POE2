@@ -1,6 +1,6 @@
 # POE2
 
-Path of Exile 2 projects: quick-reference HTML cards (builds, system cheat sheets, campaign notes) hosted with GitHub Pages for the group, plus research write-ups and code tools. Campaign cards only go as far as we've played, so the site stays spoiler-free.
+Path of Exile 2 projects: quick-reference HTML cards (builds, system cheat sheets, campaign notes) hosted with GitHub Pages for the group, plus research write-ups and code tools.
 
 **Site:** https://2dkrykvjhn-byte.github.io/POE2/
 
