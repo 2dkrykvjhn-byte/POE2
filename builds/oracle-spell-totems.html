@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oracle Spell Totems | POE2 Cards</title>
+  <link rel="stylesheet" href="../assets/css/cards.css">
+  <style>
+    .ico { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #0f0c09; object-fit: contain; flex: none; }
+    .ico.sm { width: 34px; height: 34px; border-radius: 6px; }
+    .ico.gem { border-radius: 50%; }
+    .ico-fallback { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #2a2118; color: var(--gold-bright); display: none; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; flex: none; }
+    .ico.sm + .ico-fallback { width: 34px; height: 34px; }
+
+    .hero { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+    .hero img { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--gold); background: #0f0c09; }
+    .hero .tagline { color: var(--muted); font-size: 0.92rem; margin: 2px 0 0; }
+    .pill { display: inline-block; font-size: 0.75rem; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--panel-edge); color: var(--muted); margin: 6px 6px 0 0; }
+
+    .loop { display: flex; align-items: stretch; gap: 8px; margin: 10px 0 18px; flex-wrap: wrap; }
+    .step { flex: 1 1 140px; background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; text-align: center; }
+    .step img, .step .ico-fallback { margin: 0 auto 8px; width: 56px; height: 56px; }
+    .step h3 { margin: 0 0 4px; font-size: 0.98rem; color: var(--gold-bright); }
+    .step p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .arrow { align-self: center; color: var(--gold); font-size: 1.4rem; }
+    @media (max-width: 520px) { .arrow { width: 100%; text-align: center; transform: rotate(90deg); margin: -6px 0; } }
+
+    .row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--panel-edge); }
+    .row:last-child { border-bottom: none; }
+    .row .txt strong { color: var(--gold-bright); display: block; font-size: 0.97rem; }
+    .row .txt span { color: var(--muted); font-size: 0.86rem; }
+
+    .socket { background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; margin: 8px 0 14px; }
+    .socket .main { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .socket .main strong { color: var(--gold-bright); }
+    .socket .main span { display: block; color: var(--muted); font-size: 0.85rem; }
+    .supports { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sup { display: flex; align-items: center; gap: 8px; background: #0f0c09; border: 1px solid var(--panel-edge); border-radius: 999px; padding: 4px 12px 4px 4px; font-size: 0.85rem; }
+
+    .timeline { position: relative; margin: 10px 0 16px 8px; padding-left: 22px; border-left: 2px solid var(--panel-edge); }
+    .tl { position: relative; margin-bottom: 16px; }
+    .tl::before { content: ""; position: absolute; left: -29px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); border: 2px solid var(--bg); }
+    .tl .when { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); }
+    .tl .what { font-size: 0.92rem; margin: 2px 0 6px; }
+    .tl .icons { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .callout { border-left: 3px solid var(--gold); padding: 8px 12px; background: #1d1813; border-radius: 6px; margin: 10px 0 16px; font-size: 0.92rem; }
+    .note { color: var(--muted); font-size: 0.85rem; margin: 4px 0 12px; }
+    .sources { font-size: 0.82rem; color: var(--muted); }
+    .sources a { color: var(--muted); text-decoration: underline; }
+  </style>
+  <script>
+    function icoFail(img) {
+      img.style.display = 'none';
+      var fb = img.nextElementSibling;
+      if (fb && fb.classList.contains('ico-fallback')) fb.style.display = 'flex';
+    }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <a class="back-link" href="../index.html">&larr; All cards</a>
+
+    <header class="page-header">
+      <h1>Oracle Spell Totems</h1>
+      <p>Druid &middot; Oracle &middot; Grim Pillars Spell Totem</p>
+    </header>
+
+    <article class="card card-body">
+
+      <div class="hero">
+        <img src="https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrIntFourb_Druid1.webp" alt="Druid" onerror="this.style.display='none'">
+        <div>
+          <strong style="color:var(--gold-bright);font-size:1.1rem">Set up the fight, then manage it from range.</strong>
+          <p class="tagline">Totems cast for you and draw enemy attention while you stay back and dodge.</p>
+          <span class="pill">League starter</span><span class="pill">Low APM</span><span class="pill">Low gear needs</span><span class="pill">Trade softcore</span>
+        </div>
+      </div>
+
+      <div class="callout">
+        Based on Early Access 0.5.5 guides. Gem names, numbers and unlock points may shift with 1.0; recheck once the 1.0 patch notes and day-one guide updates are out.
+      </div>
+
+      <h2>The core loop</h2>
+      <div class="loop">
+        <div class="step">
+          <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidspelltotem.webp" alt="Spell Totem" onerror="icoFail(this)"><span class="ico-fallback">ST</span>
+          <h3>1. Drop totems</h3>
+          <p>Spell Totem places totems that cast whatever spell is socketed in it.</p>
+        </div>
+        <div class="arrow">&rarr;</div>
+        <div class="step">
+          <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/expeditiongrimpillars.webp" alt="Grim Pillars" onerror="icoFail(this)"><span class="ico-fallback">GP</span>
+          <h3>2. Pillars rise</h3>
+          <p>Each totem raises Grim Pillars: ice-crystal spears that damage and freeze.</p>
+        </div>
+        <div class="arrow">&rarr;</div>
+        <div class="step">
+          <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidentangle.webp" alt="Entangle" onerror="icoFail(this)"><span class="ico-fallback">En</span>
+          <h3>3. You burst them</h3>
+          <p>Cast Entangle through the pillars to shatter them into cold explosions.</p>
+        </div>
+      </div>
+      <p class="note">Why you do step 3 yourself: pillars destroyed by anything other than you in the first half second deal far less damage. Big monsters break them naturally while you clear.</p>
+
+      <h2>The keystone that makes it work</h2>
+      <div class="row">
+        <img class="ico" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/totemmax.webp" alt="Ancestral Bond" onerror="icoFail(this)"><span class="ico-fallback">AB</span>
+        <div class="txt"><strong>Ancestral Bond</strong><span>Doubles your totem limit and removes the charge cost for placing totems. Each totem reserves 75 Spirit instead.</span></div>
+      </div>
+
+      <h2>Leveling roadmap</h2>
+      <div class="timeline">
+        <div class="tl">
+          <div class="when">Act 1 &middot; Levels 1 to 13</div>
+          <div class="what">Plain caster. Bone Cage for packs, Ravenous Swarm as a helper, then Bonestorm for bosses and Thunderstorm.</div>
+          <div class="icons">
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbonecage.webp" alt="Bone Cage" title="Bone Cage" onerror="icoFail(this)"><span class="ico-fallback">BC</span>
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchravenousswarm.webp" alt="Ravenous Swarm" title="Ravenous Swarm" onerror="icoFail(this)"><span class="ico-fallback">RS</span>
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbonestorm.webp" alt="Bonestorm" title="Bonestorm" onerror="icoFail(this)"><span class="ico-fallback">Bs</span>
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/lightningstormskill.webp" alt="Thunderstorm" title="Thunderstorm" onerror="icoFail(this)"><span class="ico-fallback">Th</span>
+          </div>
+        </div>
+        <div class="tl">
+          <div class="when">Act 2 &middot; Plants</div>
+          <div class="what">Swap Bone Cage for Entangle and path to the Wildsurge Incantation keystone. Thunderstorm makes nearby plants Overgrown.</div>
+          <div class="icons">
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidentangle.webp" alt="Entangle" title="Entangle" onerror="icoFail(this)"><span class="ico-fallback">En</span>
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/DruidWildsurgeIncantation.webp" alt="Wildsurge Incantation" title="Wildsurge Incantation" onerror="icoFail(this)"><span class="ico-fallback">WI</span>
+          </div>
+        </div>
+        <div class="tl">
+          <div class="when">Act 2 &middot; Totems online</div>
+          <div class="what">Pick up Spell Totem and Ancestral Bond together. Start with 2 totems (150 Spirit). Swap to Wand + Sceptre for the Sceptre's Spirit.</div>
+          <div class="icons">
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidspelltotem.webp" alt="Spell Totem" title="Spell Totem" onerror="icoFail(this)"><span class="ico-fallback">ST</span>
+            <img class="ico sm" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/totemmax.webp" alt="Ancestral Bond" title="Ancestral Bond" onerror="icoFail(this)"><span class="ico-fallback">AB</span>
+          </div>
+        </div>
+        <div class="tl">
+          <div class="when">First Ascendancy trial</div>
+          <div class="what">Choose Oracle. The node that matters most here adds +1 maximum totem; your guide will give the full order.</div>
+        </div>
+        <div class="tl">
+          <div class="when">Late campaign into maps</div>
+          <div class="what">Reach about 300 Spirit for 4 totems once Spell Totem is gem level 14. A belt with 2 to 3 charm slots helps get there.</div>
+        </div>
+      </div>
+
+      <h2>Main gem setup</h2>
+      <div class="socket">
+        <div class="main">
+          <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidspelltotem.webp" alt="Spell Totem" onerror="icoFail(this)"><span class="ico-fallback">ST</span>
+          <div><strong>Spell Totem</strong> holding <strong>Grim Pillars</strong><span>Your main damage. Place and forget.</span></div>
+        </div>
+        <div class="supports">
+          <span class="sup"><img class="ico sm gem" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/TotemPlacementSpeedSupportGem.webp" alt="" onerror="icoFail(this)"><span class="ico-fallback">UT</span>Urgent Totems III</span>
+          <span class="sup"><img class="ico sm gem" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/InspirationSupportGem.webp" alt="" onerror="icoFail(this)"><span class="ico-fallback">Ef</span>Efficiency II</span>
+          <span class="sup"><img class="ico sm gem" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp" alt="" onerror="icoFail(this)"><span class="ico-fallback">MA</span>Magnified Area II</span>
+          <span class="sup"><img class="ico sm gem" src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/ColdMasterySupportGem.webp" alt="" onerror="icoFail(this)"><span class="ico-fallback">CM</span>Cold Mastery</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidentangle.webp" alt="Entangle" onerror="icoFail(this)"><span class="ico-fallback">En</span>
+        <div class="txt"><strong>Entangle</strong><span>Your button. A rooted fissure that damages, slows, and shatters the pillars.</span></div>
+      </div>
+      <div class="row">
+        <img class="ico" src="https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostbomb.webp" alt="Frost Bomb" onerror="icoFail(this)"><span class="ico-fallback">FB</span>
+        <div class="txt"><strong>Frost Bomb</strong><span>Bosses: on cooldown. Chills and applies Exposure, lowering their resistances.</span></div>
+      </div>
+      <div class="row">
+        <img class="ico" src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/elementalweakness.webp" alt="Elemental Weakness" onerror="icoFail(this)"><span class="ico-fallback">EW</span>
+        <div class="txt"><strong>Elemental Weakness</strong><span>Curse for bosses and tough rares: lowers elemental resistances.</span></div>
+      </div>
+
+      <h2>How a fight goes</h2>
+      <table>
+        <tr><th>Packs</th><td>Drop totems ahead, step back, Entangle through the pillars. Move on.</td></tr>
+        <tr><th>Rares</th><td>Totems draw attention. Stay outside nasty modifiers, re-drop totems as the fight moves.</td></tr>
+        <tr><th>Bosses</th><td>Totems at the boss, curse, Frost Bomb on cooldown, then dodge roll and keep Entangling. Watch your mana on long fights.</td></tr>
+      </table>
+
+      <h2>Spirit and totem count</h2>
+      <table>
+        <tr><th>Totems</th><th>Spirit needed</th><th>Where it comes from</th></tr>
+        <tr><td>2</td><td>150</td><td>Sceptre with 120+ Spirit, plus the +30 Spirit quest reward in Act 1</td></tr>
+        <tr><td>4</td><td>~300</td><td>Add a charm-slot belt; Spell Totem at gem level 14</td></tr>
+        <tr><td>+1</td><td>&ndash;</td><td>Oracle totem node</td></tr>
+      </table>
+
+      <h2>Gear priorities</h2>
+      <table>
+        <tr><th>Act 1</th><td>Wand + Focus, or a Staff. Look for <strong>+ level to Spell Skills</strong>, then spell damage.</td></tr>
+        <tr><th>After totems</th><td>Wand + Sceptre. The Sceptre's Spirit pays for totems.</td></tr>
+        <tr><th>Armour pieces</th><td>Life and resistances first. Armour and Energy Shield bases suit the Druid.</td></tr>
+        <tr><th>Upgrade order</th><td>Weapon, boots, then gloves, rings and amulet.</td></tr>
+        <tr><th>Uniques</th><td>None required.</td></tr>
+      </table>
+
+      <h2>About the Oracle</h2>
+      <p class="note">The Oracle's signature trick lets you take passives near a keystone without connecting to them. Follow your guide's tree for the first league; that's where the puzzle lives. Some guides level as Shaman for its extra Spirit and swap to Oracle at maps. That's also your fallback, so nothing is wasted either way.</p>
+
+      <p class="sources">Sources:
+        <a href="https://mobalytics.gg/poe-2/profile/allie/builds/allie-oracle-spell-totem-leaguestarter">Allie's Spell Totem Oracle (Mobalytics)</a> &middot;
+        <a href="https://maxroll.gg/poe2/build-guides/grim-pillars-spell-totem-oracle-build-guide">Grim Pillars Spell Totem Oracle (Maxroll)</a> &middot;
+        <a href="https://mobalytics.gg/poe-2/profile/imexile/builds/0-5-spark-totem-oracle-imexile">Grim Totem Oracle (Mobalytics)</a> &middot;
+        <a href="https://poe2db.tw/us/Oracle">PoE2DB</a> for gem text and icons.
+        Checked December 8, 2026.
+      </p>
+    </article>
+
+    <footer class="footer">Fan-made reference. Path of Exile 2 and its icons belong to Grinding Gear Games.</footer>
+  </main>
+</body>
+</html>
