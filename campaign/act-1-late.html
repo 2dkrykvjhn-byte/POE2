@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Act 1, Part 2 | POE2 Cards</title>
+  <link rel="stylesheet" href="../assets/css/cards.css">
+  <style>
+    .ico { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #0f0c09; object-fit: contain; flex: none; }
+    .ico.sm { width: 34px; height: 34px; border-radius: 6px; }
+    .ico.gem { border-radius: 50%; }
+    .ico-fallback { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #2a2118; color: var(--gold-bright); display: none; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; flex: none; }
+    .ico.sm + .ico-fallback { width: 34px; height: 34px; }
+
+    .hero { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+    .hero img { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--gold); background: #0f0c09; }
+    .hero .tagline { color: var(--muted); font-size: 0.92rem; margin: 2px 0 0; }
+    .pill { display: inline-block; font-size: 0.75rem; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--panel-edge); color: var(--muted); margin: 6px 6px 0 0; }
+
+    .loop { display: flex; align-items: stretch; gap: 8px; margin: 10px 0 18px; flex-wrap: wrap; }
+    .step { flex: 1 1 140px; background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; text-align: center; }
+    .step img, .step .ico-fallback { margin: 0 auto 8px; width: 56px; height: 56px; }
+    .step h3 { margin: 0 0 4px; font-size: 0.98rem; color: var(--gold-bright); }
+    .step p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .arrow { align-self: center; color: var(--gold); font-size: 1.4rem; }
+    @media (max-width: 520px) { .arrow { width: 100%; text-align: center; transform: rotate(90deg); margin: -6px 0; } }
+
+    .row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--panel-edge); }
+    .row:last-child { border-bottom: none; }
+    .row .txt strong { color: var(--gold-bright); display: block; font-size: 0.97rem; }
+    .row .txt span { color: var(--muted); font-size: 0.86rem; }
+
+    .socket { background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; margin: 8px 0 14px; }
+    .socket .main { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .socket .main strong { color: var(--gold-bright); }
+    .socket .main span { display: block; color: var(--muted); font-size: 0.85rem; }
+    .supports { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sup { display: flex; align-items: center; gap: 8px; background: #0f0c09; border: 1px solid var(--panel-edge); border-radius: 999px; padding: 4px 12px 4px 4px; font-size: 0.85rem; }
+
+    .timeline { position: relative; margin: 10px 0 16px 8px; padding-left: 22px; border-left: 2px solid var(--panel-edge); }
+    .tl { position: relative; margin-bottom: 16px; }
+    .tl::before { content: ""; position: absolute; left: -29px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); border: 2px solid var(--bg); }
+    .tl .when { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); }
+    .tl .what { font-size: 0.92rem; margin: 2px 0 6px; }
+    .tl .icons { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .callout { border-left: 3px solid var(--gold); padding: 8px 12px; background: #1d1813; border-radius: 6px; margin: 10px 0 16px; font-size: 0.92rem; }
+    .note { color: var(--muted); font-size: 0.85rem; margin: 4px 0 12px; }
+    .sources { font-size: 0.82rem; color: var(--muted); }
+    .sources a { color: var(--muted); text-decoration: underline; }
+  </style>
+  <script>
+    function icoFail(img) {
+      img.style.display = 'none';
+      var fb = img.nextElementSibling;
+      if (fb && fb.classList.contains('ico-fallback')) fb.style.display = 'flex';
+    }
+  </script>
+  <style>
+    .zone { border: 1px solid var(--panel-edge); border-radius: 10px; padding: 10px 12px; margin: 10px 0; background: #17130f; }
+    .zone h3 { margin: 0; color: var(--gold-bright); font-size: 1.02rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .zone h3 small { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+    .zone ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.92rem; }
+    .zone li { margin: 3px 0; }
+    .flag { display:inline-block; font-size:0.72rem; line-height:1.4; padding:0 7px; border-radius:999px; margin-right:5px; border:1px solid; vertical-align: 1px; }
+    .flag.perm { color:#e6c27a; } .flag.gem { color:#6fa86a; } .flag.miss { color:#d46a5a; } .flag.new { color:#5b8fc7; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <a class="back-link" href="../index.html">&larr; All cards</a>
+
+    <header class="page-header">
+      <h1>Act 1, Part 2</h1>
+      <p>Cemetery of the Eternals &middot; the Hunting Grounds &middot; Freythorn &middot; Ogham &middot; Count Geonor</p>
+    </header>
+
+    <article class="card card-body">
+
+      <div class="hero">
+        <div>
+          <strong style="color:var(--gold-bright);font-size:1.1rem">The Cemetery to Count Geonor: area levels 7 to 15.</strong>
+          <p class="tagline">The half of Act 1 with the big permanent rewards. Most of them sit behind optional bosses, which is exactly why people miss them.</p>
+          <span class="pill">Area level 7 to 15</span><span class="pill">9 zones</span><span class="pill">Checked for 1.0</span>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Legend:</strong><br><span class="flag perm">Permanent</span>stays on your character <span class="flag gem">Gem</span>uncut gem or gear <span class="flag miss">Easy to miss</span>optional, most players walk past it <span class="flag new">1.0</span>changed in 1.0
+      </div>
+
+      <h2>Don't walk past these</h2>
+      <table>
+        <tr><th>Hunting Grounds</th><td><span class="flag perm">Permanent</span><span class="flag miss">Easy to miss</span><strong>The Crowbell</strong>: +2 weapon set passive points. Optional boss.</td></tr>
+        <tr><th>Freythorn</th><td><span class="flag perm">Permanent</span><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>The King in the Mists</strong>: +30 Spirit and a level 4 Uncut Spirit Gem. Freythorn is an optional side zone, and this is the single biggest reward of the act for minion builds.</td></tr>
+        <tr><th>Ogham Farmlands</th><td><span class="flag perm">Permanent</span><strong>Una's Lute</strong>: in a village hut. Bring it to Una in town for +2 weapon set passive points.</td></tr>
+        <tr><th>Ogham Village</th><td><span class="flag perm">Permanent</span><strong>Renly's Smithing Tools</strong>: unlocks the Salvage Bench (Finding the Forge).</td></tr>
+        <tr><th>Manor Ramparts</th><td><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>The Gallows</strong>, near the checkpoint: Uncut Support Gem.</td></tr>
+        <tr><th>Ogham Manor</th><td><span class="flag perm">Permanent</span><span class="flag miss">Easy to miss</span><strong>Candlemass, the Living Rite</strong>: +20 maximum Life. Optional, on the way down to Geonor.</td></tr>
+      </table>
+      <p class="note">Act 1 total: +4 weapon set passive points, +30 Spirit, +10% Cold Resistance (Beira, Part 1), +20 maximum Life and the Salvage Bench.</p>
+
+      <h2>Route</h2>
+      <div class="zone"><h3>1. Cemetery of the Eternals <small>Area 7 &middot; waypoint</small></h3><ul><li>Starts <strong>Sorrow Among Stones</strong>. The Memorial Gate to Lachlann is locked until you have both key pieces.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Haunted Treasure</strong>: Uncut Support Gem.</li><li>Find the entrances to the Tomb of the Consort and the Mausoleum of the Praetor.</li></ul></div>
+
+      <div class="zone"><h3>2. Tomb of the Consort and Mausoleum of the Praetor <small>Area 8 &middot; waypoints &middot; either order</small></h3><ul><li><strong>Asinia</strong> (Tomb): four Death Runes appear under you, so keep moving. If she walls you in with bones, break out fast.</li><li><strong>Draven</strong> (Mausoleum): dodge the widening stomp line after its audio cue. Around three quarters health, spirits appear; don't step on one standing on a grave, or it summons an Eternal Knight that reflects damage.</li><li>Each drops a <strong>Memorial Key</strong> piece.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Embattled Trove</strong>: Uncut Support Gem. <strong>Forgotten Riches</strong>: gold.</li></ul></div>
+
+      <div class="zone"><h3>3. Back to the Cemetery <small>Memorial Gate</small></h3><ul><li>Boss: <strong>Lachlann of Endless Lament</strong>. Dodge his large cone Earthquake, which can one-shot a low-life character, and watch for a ghost that burrows and bursts out under you.</li><li><span class="flag gem">Gem</span>Drops <strong>Count Lachlann's Ring</strong>. One guide also lists a level 3 Uncut Skill Gem from the Cemetery.</li></ul></div>
+
+      <div class="zone"><h3>4. The Hunting Grounds <small>Area 10 &middot; waypoint</small></h3><ul><li>A dangerous zone for its level. Find the Freythorn entrance on the way.</li><li><span class="flag perm">Permanent</span><span class="flag miss">Easy to miss</span>Optional boss <strong>The Crowbell</strong>: +2 weapon set passive points. Claw swipes, bell slams and an enraged flurry. Play defensively and hit back after each combo.</li></ul></div>
+
+      <div class="zone"><h3>5. Freythorn (optional) <small>Area 11 &middot; waypoint</small></h3><ul><li>Activate the ritual altars, then use the <strong>Gembloom Skull</strong> to call <strong>The King in the Mists</strong>.</li><li>When a red circle marks you, stand still. When it's purple, keep moving or you'll be frozen. Kill his affliction totem fast; it hits harder the longer it lives.</li><li><span class="flag perm">Permanent</span><span class="flag gem">Gem</span>+30 Spirit and a level 4 <strong>Uncut Spirit Gem</strong>.</li><li><span class="flag gem">Gem</span>Quest reward from <strong>Finn</strong>: your choice of a Ruby, Sapphire or Topaz Charm.</li><li><span class="flag new">1.0</span>The unique boots <strong>Beetlebite</strong> no longer drop here; they moved to Act 2.</li></ul></div>
+
+      <div class="zone"><h3>6. Ogham Farmlands <small>Area 12 &middot; waypoint</small></h3><ul><li><span class="flag perm">Permanent</span><strong>Una's Lute</strong> is in a village hut. Take it to Una in town for +2 weapon set passive points.</li></ul></div>
+
+      <div class="zone"><h3>7. Ogham Village <small>Area 13 &middot; waypoint</small></h3><ul><li>Boss: <strong>The Executioner</strong>. He keeps calling soldiers, so clear them. When his axe glows red, an explosion follows. Also watch for the guillotine and a double leap slam; walk out of or roll through the slams.</li><li>Free the prisoner on the platform, <strong>Leitis</strong>.</li><li><span class="flag perm">Permanent</span>Take <strong>Renly's Smithing Tools</strong> back to him to unlock the <strong>Salvage Bench</strong>. Research notes also list an Artificer's Orb and a Blank Rune here.</li></ul></div>
+
+      <div class="zone"><h3>8. The Manor Ramparts <small>Area 14 &middot; waypoint</small></h3><ul><li><span class="flag gem">Gem</span>Talk to <strong>Leitis</strong> in town for an Uncut Skill Gem.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>The Gallows</strong>, near the checkpoint: Uncut Support Gem.</li></ul></div>
+
+      <div class="zone"><h3>9. Ogham Manor <small>Area 15 &middot; waypoint</small></h3><ul><li><span class="flag perm">Permanent</span><span class="flag miss">Easy to miss</span>First floor, optional: <strong>Candlemass, the Living Rite</strong>. Fire attacks, including a fake-out slash into a fireball, a leap slam, a tracking breath and mortar volleys from his back. Use the Psalm of Madness and Candlemass' Essence for +20 maximum Life.</li><li>Last floor: <strong>Count Geonor</strong>. Frost walls form in a cone, then shatter under an overhead slam; dodge roll through them. Later, fog fills the arena and spawns monsters that refill your flasks, and he lunges at the end of each voice line. He comes back as the <strong>Putrid Wolf</strong> with wider attacks.</li><li>Killing him moves the story to Act 2.</li></ul></div>
+
+
+      <h2>Level breakpoints</h2>
+      <table>
+        <tr><th>Lachlann (area 7 to 8)</th><td>His Earthquake one-shots low-life characters. Have some life on gear and stay out of the cone.</td></tr>
+        <tr><th>Hunting Grounds onward</th><td>Arrive at or above each area's level; the zone itself is rough before the Crowbell.</td></tr>
+        <tr><th>Count Geonor (area 15)</th><td><strong>Level 14 or 15.</strong> A level or two higher makes his wolf phase noticeably easier.</td></tr>
+      </table>
+      <p class="note">Geonor's target comes from a 1.0 guide. The other rows are sensible floors, not published numbers.</p>
+
+      <h2>Build checklist for this stretch</h2>
+      <table>
+        <tr><th>Spirit Walker</th><td>The King in the Mists' Spirit gem becomes <strong>War Banner</strong>. Spend the 4 weapon set points as the build card shows. <a href="../builds/spirit-walker-minion-army.html">Build card</a></td></tr>
+        <tr><th>Witchhunter</th><td>Your first Spirit gem: <strong>Herald of Ash</strong>. The weapon set points feed the two-ammo trick. <a href="../builds/witchhunter-permafrost-bolt.html">Build card</a></td></tr>
+        <tr><th>Infernalist</th><td>The Spirit gem becomes <strong>Raging Spirits</strong>, then drop Contagion. Don't skip Freythorn: +30 Spirit is another minion. <a href="../builds/infernalist-minion-army.html">Build card</a></td></tr>
+        <tr><th>Everyone</th><td>Salvage anything with quality or sockets once the bench is up. Keep about 5,000 gold aside if your build plans a respec.</td></tr>
+      </table>
+
+      <p class="sources">Sources:
+        <a href="https://conquestcapped.com/guides/path-of-exile-2/act-1/">Conquest Capped Act 1 (1.0)</a> &middot;
+        <a href="https://pathofexile.gg/path-of-exile-2-act-1-walkthrough">pathofexile.gg Act 1 (1.0)</a> &middot;
+        <a href="https://poe2forge.com/guides/path-of-exile-2-act-1-walkthrough/">PoE2 Forge</a> (area levels) &middot;
+        <a href="https://outputlag.com/guides/path-of-exile-2-1-0-campaign-acts-zones-bosses/">Outputlag 1.0 campaign</a> &middot;
+        official 1.0 patch notes via <a href="https://exilesbase.com/poe2/patch-notes/1.0.0">ExilesBase</a>.
+        Research notes: <a href="https://github.com/2dkrykvjhn-byte/POE2/blob/main/research/act-1-campaign.md">act-1-campaign.md</a>. Checked December 12, 2026.
+      </p>
+    </article>
+
+    <footer class="footer">Fan-made reference. Path of Exile 2 belongs to Grinding Gear Games.</footer>
+  </main>
+</body>
+</html>

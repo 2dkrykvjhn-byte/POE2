@@ -76,7 +76,7 @@ def load(path, start, limit=None):
     return out, adj
 
 
-def render(steps, adj, start, outfile, numbered=False, labels=(), pad=420, W=760, mark='S', start_label='Start'):
+def render(steps, adj, start, outfile, numbered=False, labels=(), pad=420, W=760, mark='S', start_label='Start', rs=1.0):
     keys = [k for k, _, _ in steps] + [start]
     xs, ys = zip(*(pos(k) for k in keys))
     x0, x1, y0, y1 = min(xs) - pad, max(xs) + pad, min(ys) - pad, max(ys) + pad
@@ -107,11 +107,11 @@ def render(steps, adj, start, outfile, numbered=False, labels=(), pad=420, W=760
         if real:
             i += 1
         big = v.get('isKeystone') or v.get('isNotable')
-        r = 15 if v.get('isKeystone') else 13 if big else 11
+        r = (15 if v.get('isKeystone') else 13 if big else 11) * rs
         o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#0d0b09" stroke="{c}" stroke-width="2.5"{"" if real else " stroke-dasharray=\"3 3\""}/>')
         t = (str(i) if real else '') if numbered else ('A' if v['name'] == 'Attribute' else 'J' if 'Jewel' in v['name'] else '')
         if t:
-            o.append(f'<text x="{x:.1f}" y="{y + 4.5:.1f}" text-anchor="middle" font-size="12.5" font-weight="800" fill="{c}" font-family="Segoe UI,sans-serif">{t}</text>')
+            o.append(f'<text x="{x:.1f}" y="{y + 4.5 * rs:.1f}" text-anchor="middle" font-size="{12.5 * rs:.1f}" font-weight="800" fill="{c}" font-family="Segoe UI,sans-serif">{t}</text>')
     sx, sy = P(start)
     o.append(f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="14" fill="#c8a464" stroke="#0d0b09" stroke-width="3"/>')
     o.append(f'<text x="{sx:.1f}" y="{sy + 4:.1f}" text-anchor="middle" font-size="11" font-weight="800" fill="#0d0b09" font-family="Segoe UI,sans-serif">{mark}</text>')

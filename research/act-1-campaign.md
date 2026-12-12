@@ -1,6 +1,6 @@
 # Act 1 campaign (1.0)
 
-Checked 2026-12-12, the day after the 1.0 launch. Feeds `campaign/act-1-early.html` (Riverbank to the Grim Tangle) and the planned part 2 card (Cemetery of the Eternals to Count Geonor).
+Checked 2026-12-12, the day after the 1.0 launch. Feeds `campaign/act-1-early.html` (Riverbank to the Grim Tangle) and `campaign/act-1-late.html` (Cemetery of the Eternals to Count Geonor).
 
 ## What 1.0 changed in Act 1
 
@@ -44,9 +44,28 @@ Act 1 permanent total: +4 Weapon Set Passive Skill Points, +30 Spirit, +10% Cold
 - The Rust King: spawned by activating the third Obelisk of Rust. Watch for outward sword rings and a projectile volley after two whip slashes; kill his Ancient Ezomyte warriors early.
 - Ervig, the Rotten Druid: throws boulders after an audio cue and can teleport you onto exploding fungus; damage him to interrupt his vine summon.
 
+## Boss notes (late act)
+
+- Asinia: four Death Runes appear under you; keep moving and break out of her bone walls.
+- Draven: dodge the widening stomp line after its audio cue. Around 75% health, spirits appear; one standing on a grave summons a damage-reflecting Eternal Knight if you step on it.
+- Lachlann: large cone Earthquake can one-shot low-life characters; a burrowing ghost bursts out of the ground.
+- The Crowbell: claw swipes, bell slams, enraged flurry. Attack after each combo.
+- The King in the Mists: stand still under a red circle, keep moving under a purple one (or freeze). Kill the affliction totem fast.
+- The Executioner: summons soldiers; red axe glow means an explosion; guillotine and double leap slam.
+- Candlemass: fake-out slash into fireball, leap slam, tracking breath, mortar volleys.
+- Count Geonor: frost walls in a cone, shattered by an overhead slam (dodge roll through). Fog phase spawns monsters that refill flasks; he lunges at the end of each voice line. Returns as the Putrid Wolf.
+
+## Late act extras
+
+- Cemetery: Haunted Treasure holds an Uncut Support Gem. pathofexile.gg lists a level 3 Uncut Skill Gem from the Cemetery (location not given).
+- Ogham Village: free Leitis after the Executioner; talk to her in town for an Uncut Skill Gem (Conquest Capped).
+- Manor Ramparts: the Gallows are near the checkpoint.
+- Candlemass' +20 Life comes from the Psalm of Madness and Candlemass' Essence.
+- Finn's Freythorn reward: Ruby, Sapphire or Topaz Charm.
+
 ## Level guidance
 
-No source publishes per-boss level targets. Area levels climb about one per zone (1 to 6 through the Grim Tangle, 15 at Ogham Manor). The only explicit tips: a level or two before Beira, and level 14 to 15 before Count Geonor.
+No source publishes per-boss level targets. Area levels climb about one per zone (1 to 6 through the Grim Tangle, 15 at Ogham Manor). The only explicit tips: a level or two before Beira, and level 14 to 15 before Count Geonor (pathofexile.gg: 14 is comfortable, a level or two more makes his wolf phase easier).
 
 ## Sources
 

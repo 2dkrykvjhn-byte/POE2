@@ -27,4 +27,4 @@ python3 luadata.py <PoB>/src/TreeData/1_0/tree.lua tree10.json
 TREE10=tree10.json TREE05=<PoB>/src/TreeData/0_5/tree.json python3 -c "exec(open('render_10.py').read()); ..."
 ```
 
-Starts: Huntress 50459, Mercenary 50986, Druid 61525. Checked against the planner's "Next node" hints: about 95% of nodes match by name.
+Starts: Huntress 50459, Mercenary 50986, Druid 61525, Witch 54447. `render(..., rs=0.6)` shrinks the allocated node circles for wide, zoomed-out maps. Checked against the planner's "Next node" hints: about 95% of nodes match by name.
