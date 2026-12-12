@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Act 1, Part 1 | POE2 Cards</title>
+  <link rel="stylesheet" href="../assets/css/cards.css">
+  <style>
+    .ico { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #0f0c09; object-fit: contain; flex: none; }
+    .ico.sm { width: 34px; height: 34px; border-radius: 6px; }
+    .ico.gem { border-radius: 50%; }
+    .ico-fallback { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--panel-edge); background: #2a2118; color: var(--gold-bright); display: none; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; flex: none; }
+    .ico.sm + .ico-fallback { width: 34px; height: 34px; }
+
+    .hero { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+    .hero img { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--gold); background: #0f0c09; }
+    .hero .tagline { color: var(--muted); font-size: 0.92rem; margin: 2px 0 0; }
+    .pill { display: inline-block; font-size: 0.75rem; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--panel-edge); color: var(--muted); margin: 6px 6px 0 0; }
+
+    .loop { display: flex; align-items: stretch; gap: 8px; margin: 10px 0 18px; flex-wrap: wrap; }
+    .step { flex: 1 1 140px; background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; text-align: center; }
+    .step img, .step .ico-fallback { margin: 0 auto 8px; width: 56px; height: 56px; }
+    .step h3 { margin: 0 0 4px; font-size: 0.98rem; color: var(--gold-bright); }
+    .step p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .arrow { align-self: center; color: var(--gold); font-size: 1.4rem; }
+    @media (max-width: 520px) { .arrow { width: 100%; text-align: center; transform: rotate(90deg); margin: -6px 0; } }
+
+    .row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--panel-edge); }
+    .row:last-child { border-bottom: none; }
+    .row .txt strong { color: var(--gold-bright); display: block; font-size: 0.97rem; }
+    .row .txt span { color: var(--muted); font-size: 0.86rem; }
+
+    .socket { background: #1d1813; border: 1px solid var(--panel-edge); border-radius: 10px; padding: 12px; margin: 8px 0 14px; }
+    .socket .main { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .socket .main strong { color: var(--gold-bright); }
+    .socket .main span { display: block; color: var(--muted); font-size: 0.85rem; }
+    .supports { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sup { display: flex; align-items: center; gap: 8px; background: #0f0c09; border: 1px solid var(--panel-edge); border-radius: 999px; padding: 4px 12px 4px 4px; font-size: 0.85rem; }
+
+    .timeline { position: relative; margin: 10px 0 16px 8px; padding-left: 22px; border-left: 2px solid var(--panel-edge); }
+    .tl { position: relative; margin-bottom: 16px; }
+    .tl::before { content: ""; position: absolute; left: -29px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); border: 2px solid var(--bg); }
+    .tl .when { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); }
+    .tl .what { font-size: 0.92rem; margin: 2px 0 6px; }
+    .tl .icons { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .callout { border-left: 3px solid var(--gold); padding: 8px 12px; background: #1d1813; border-radius: 6px; margin: 10px 0 16px; font-size: 0.92rem; }
+    .note { color: var(--muted); font-size: 0.85rem; margin: 4px 0 12px; }
+    .sources { font-size: 0.82rem; color: var(--muted); }
+    .sources a { color: var(--muted); text-decoration: underline; }
+  </style>
+  <script>
+    function icoFail(img) {
+      img.style.display = 'none';
+      var fb = img.nextElementSibling;
+      if (fb && fb.classList.contains('ico-fallback')) fb.style.display = 'flex';
+    }
+  </script>
+  <style>
+    .zone { border: 1px solid var(--panel-edge); border-radius: 10px; padding: 10px 12px; margin: 10px 0; background: #17130f; }
+    .zone h3 { margin: 0; color: var(--gold-bright); font-size: 1.02rem; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .zone h3 small { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+    .zone ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.92rem; }
+    .zone li { margin: 3px 0; }
+    .flag { display:inline-block; font-size:0.72rem; line-height:1.4; padding:0 7px; border-radius:999px; margin-right:5px; border:1px solid; vertical-align: 1px; }
+    .flag.perm { color:#e6c27a; } .flag.gem { color:#6fa86a; } .flag.miss { color:#d46a5a; } .flag.new { color:#5b8fc7; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <a class="back-link" href="../index.html">&larr; All cards</a>
+
+    <header class="page-header">
+      <h1>Act 1, Part 1</h1>
+      <p>The Riverbank &middot; Clearfell &middot; the Grelwood &middot; the Red Vale &middot; the Grim Tangle</p>
+    </header>
+
+    <article class="card card-body">
+
+      <div class="hero">
+        <div>
+          <strong style="color:var(--gold-bright);font-size:1.1rem">The Riverbank to the Grim Tangle: area levels 1 to 6.</strong>
+          <p class="tagline">From waking up on the shore to freeing the Hooded One. Everything here you get once per character: the campaign has no second difficulty in 1.0.</p>
+          <span class="pill">Area level 1 to 6</span><span class="pill">7 zones</span><span class="pill">Checked for 1.0</span>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Legend:</strong><br><span class="flag perm">Permanent</span>stays on your character <span class="flag gem">Gem</span>uncut gem or gear <span class="flag miss">Easy to miss</span>optional, most players walk past it <span class="flag new">1.0</span>changed in 1.0
+      </div>
+
+      <h2>Don't walk past these</h2>
+      <table>
+        <tr><th>Clearfell</th><td><span class="flag perm">Permanent</span><strong>Beira of the Rotten Pack</strong>: +10% Cold Resistance. Optional boss near the centre of the zone.</td></tr>
+        <tr><th>Clearfell</th><td><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Mysterious Campsite</strong>: Abandoned Stash with an Uncut Skill Gem. That's your second skill, so don't skip it.</td></tr>
+        <tr><th>Mud Burrow</th><td><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span>Optional side zone off Clearfell: an Uncut Skill Gem from the Devourer and an Uncut Support Gem from the quest.</td></tr>
+        <tr><th>Grelwood</th><td><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Areagne's Hut</strong>: Uncut Support Gem plus a Medium Life Flask and a Medium Mana Flask. The hardest early fight.</td></tr>
+        <tr><th>Grim Tangle</th><td><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Ervig, the Rotten Druid</strong>: optional, drops an Uncut Support Gem.</td></tr>
+      </table>
+      <p class="note">The act's bigger permanent rewards (+4 weapon set points, +30 Spirit, +20 Life) are all in the second half; they'll be on the Part 2 card.</p>
+
+      <h2>Route</h2>
+      <div class="zone"><h3>1. The Riverbank <small>Area 1 &middot; no waypoint</small></h3><ul><li>Talk to the wounded man, kill the first zombie for your starting weapon.</li><li><span class="flag gem">Gem</span>Large chest about halfway through: your first skill gem. Socket it from the Skills panel and put it on your bar.</li><li>Boss: <strong>The Bloated Miller</strong>. He explodes corpses; step away when he raises his arms.</li></ul></div>
+
+      <div class="zone"><h3>2. Clearfell Encampment <small>Town &middot; waypoint</small></h3><ul><li><span class="flag gem">Gem</span>Talk to <strong>Renly</strong> for an Uncut Skill Gem (level 1).</li><li>Crossbow builds (both build cards on this site): buy the <strong>Makeshift Crossbow</strong> from Renly if one hasn't dropped.</li><li>Stash and healing well are here. Vendors restock as you level, so check them each visit.</li></ul></div>
+
+      <div class="zone"><h3>3. Clearfell <small>Area 2 &middot; waypoint</small></h3><ul><li><span class="flag new">1.0</span>Conquerors league: free <strong>Varric</strong> and his mercenaries. From here on, every zone has small supply caches; grab them and bring them back to him.</li><li><span class="flag perm">Permanent</span><strong>Beira of the Rotten Pack</strong> near the centre: +10% Cold Resistance (use the Head of the Winter Wolf she drops). She's tough at level 1 or 2, so gain a level or two first.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Mysterious Campsite</strong> (campfire): Abandoned Stash with an Uncut Skill Gem.</li><li><span class="flag new">1.0</span>Healing the Hooded One here now starts <strong>Finding the Forge</strong> with Renly. The Smithing Tools themselves are later, in Ogham Village.</li><li>Mud Burrow entrance is on the right side; the Grelwood exit is usually top right.</li></ul></div>
+
+      <div class="zone"><h3>4. Mud Burrow (optional) <small>Area 3 &middot; no waypoint</small></h3><ul><li>Boss: <strong>The Devourer</strong>. It burrows and erupts, and a tail joins later. Move away when its head turns green; dodge roll through the poison barrage after its red flash.</li><li><span class="flag gem">Gem</span>Uncut Skill Gem from the boss, Uncut Support Gem from the Treacherous Ground quest.</li></ul></div>
+
+      <div class="zone"><h3>5. The Grelwood <small>Area 4 &middot; waypoint &middot; the act's hub</small></h3><ul><li>Find <strong>Una</strong>, and pick up the waypoints toward the <strong>Red Vale</strong> and the <strong>Grim Tangle</strong>; you'll come back through here.</li><li><span class="flag gem">Gem</span>Optional: <strong>Gerung, the Brambleghast</strong> seals you in. Its Volatile Slam can one-shot a low-life character, so kill the vines fast. Uncut Skill Gem.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span><strong>Areagne's Hut</strong>: Uncut Support Gem, Medium Life Flask, Medium Mana Flask.</li></ul></div>
+
+      <div class="zone"><h3>6. The Red Vale <small>Area 5 &middot; waypoint</small></h3><ul><li>Activate the three <strong>Obelisks of Rust</strong>. The third spawns <strong>The Rust King</strong>.</li><li>Rust King: outward rings of swords, and a projectile volley after two whip slashes. Kill his Ancient Ezomyte warriors early.</li><li><span class="flag gem">Gem</span>He drops the third Runed Girdle, and you get an Uncut Skill Gem (level 3). Spirit Walker cuts <strong>Flash Grenade</strong> with its first level 3 gem.</li></ul></div>
+
+      <div class="zone"><h3>7. Back to the Grelwood <small>Tree of Souls</small></h3><ul><li>Give Renly the three girdles for <strong>Runed Spikes</strong> (waypoint to town and back).</li><li>Break the three <strong>Runic Seals</strong> at the Tree of Souls to free the Hooded One.</li></ul></div>
+
+      <div class="zone"><h3>8. The Grim Tangle <small>Area 6 &middot; waypoint</small></h3><ul><li><span class="flag new">1.0</span>You can summon <strong>Una</strong> here right after freeing the Hooded One; no trip back to town needed.</li><li><span class="flag gem">Gem</span><span class="flag miss">Easy to miss</span>Optional: <strong>Ervig, the Rotten Druid</strong>. Boulders follow an audio cue, and he can teleport you onto exploding fungus. Hit him to interrupt his vine summon. Uncut Support Gem.</li><li>Next: the Cemetery of the Eternals (Part 2).</li></ul></div>
+
+
+      <h2>Level breakpoints</h2>
+      <table>
+        <tr><th>Beira (area 2)</th><td>Be level 3 or 4. She's the first real wall for new characters.</td></tr>
+        <tr><th>Brambleghast, Areagne (area 4)</th><td>Pick up life on gear first. Both can one-shot a fresh character; they're optional, so come back if a try goes badly.</td></tr>
+        <tr><th>Through area 6</th><td>Staying a level or so above each zone keeps fights comfortable. <span class="flag new">1.0</span>1.0 adjusted campaign XP so you fall behind less often.</td></tr>
+      </table>
+      <p class="note">No source publishes per-boss level targets for early Act 1. These are sensible floors, not rules.</p>
+
+      <h2>Build checklist for this stretch</h2>
+      <table>
+        <tr><th>Both</th><td>Get a <strong>Makeshift Crossbow</strong> (drop or Renly). Sell blues and rares for gold; salvage anything with quality or sockets once the bench is unlocked.</td></tr>
+        <tr><th>Spirit Walker</th><td>Twister first, <strong>Explosive Grenade</strong> once you have a crossbow and your second level 1 gem, <strong>Flash Grenade</strong> at the Red Vale. Start saving toward the 5,000 gold respec. <a href="../builds/spirit-walker-minion-army.html">Build card</a></td></tr>
+        <tr><th>Witchhunter</th><td>Same skills from level 1: Permafrost Bolts and Fragmentation Rounds as soon as you can cut them. Upgrade the crossbow at every chance. <a href="../builds/witchhunter-permafrost-bolt.html">Build card</a></td></tr>
+      </table>
+
+      <p class="sources">Sources:
+        <a href="https://conquestcapped.com/guides/path-of-exile-2/act-1/">Conquest Capped Act 1 (1.0)</a> &middot;
+        <a href="https://pathofexile.gg/path-of-exile-2-act-1-walkthrough">pathofexile.gg Act 1 (1.0)</a> &middot;
+        <a href="https://poe2forge.com/guides/path-of-exile-2-act-1-walkthrough/">PoE2 Forge</a> (area levels) &middot;
+        <a href="https://outputlag.com/guides/path-of-exile-2-1-0-campaign-acts-zones-bosses/">Outputlag 1.0 campaign</a> &middot;
+        official 1.0 patch notes via <a href="https://exilesbase.com/poe2/patch-notes/1.0.0">ExilesBase</a>.
+        Research notes: <a href="https://github.com/2dkrykvjhn-byte/POE2/blob/main/research/act-1-campaign.md">act-1-campaign.md</a>. Checked December 12, 2026.
+      </p>
+    </article>
+
+    <footer class="footer">Fan-made reference. Path of Exile 2 belongs to Grinding Gear Games.</footer>
+  </main>
+</body>
+</html>
